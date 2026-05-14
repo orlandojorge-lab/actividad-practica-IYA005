@@ -2,5 +2,16 @@
   "java.project.sourcePaths": ["src"],
   "java.project.outputPath": "bin",
   "java.project.referencedLibraries": ["lib/**/*.jar"],
-  "cSpell.words": ["descripcion", "egresos", "Manutencion", "opcion"]
+  "cSpell.words": [
+    "Anio",
+    "CAMPEON",
+    "descripcion",
+    "egresos",
+    "FILANTROPIA",
+    "Finalizacion",
+    "Logica",
+    "Manutencion",
+    "opcion",
+    "Transaccion"
+  ]
 }
