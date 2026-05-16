@@ -169,12 +169,13 @@ Programa en Java que simula las finanzas personales de un jugador a lo largo de 
 ### 4) Procesos automáticos al inicio de cada año (en `src\App.java`)
 
 El método `procesarInicioDeAnio(anio)` centraliza la simulación anual:
-    - Cobra contratos vigentes si todavía no se cobró ese año.
-    - Genera bonos según eventos (`FinanzasUtils`) y los registra como ingresos.
-    - Aplica una multa automática (5% de contratos de equipo) si corresponde.
-    - Calcula ganancia por inversiones del año y la capitaliza (reinversión).
-    - Calcula una donación anual en base a ingresos netos acumulados (5% + 3% extra si fue campeón).
-    - Distribuye ahorro/inversión de los ingresos del año (si tienen porcentajes).
+
+* Cobra contratos vigentes si todavía no se cobró ese año.
+* Genera bonos según eventos (`FinanzasUtils`) y los registra como ingresos.
+* Aplica una multa automática (5% de contratos de equipo) si corresponde.
+* Calcula ganancia por inversiones del año y la capitaliza (reinversión).
+* Calcula una donación anual en base a ingresos netos acumulados (5% + 3% extra si fue campeón).
+* Distribuye ahorro/inversión de los ingresos del año (si tienen porcentajes).
 
 ### 5) Vista de estado (Swing)
 
